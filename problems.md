@@ -26,3 +26,24 @@ recess.
 per board
 
 - [ ] `GPIO_VREF` should be connected to `CM5_3.3V` instead of `3V3B`
+
+- [ ] protection Zeners are reversed, effectively shorting CC to GND
+
+- [ ] some footprints lack a dot to simplify component orientation
+during assembly as well as visual control
+
+- [ ] Gerber files are shit → CC trace is shorted to zones. No idea
+how that happened
+
+- [ ] ordered wrong copper thickness
+
+- [ ] accidentally tented all vias including thermal ones. caused by not checking gerbers
+properly. Some vias are tented only on top.
+
+- [ ] Gerber is shit → CC trace is shorted to a copper zone. No idea
+how that happened
+
+- [ ] CM5 doesn't boot as of 2026-11-28
+
+
+
